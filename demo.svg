@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 496" role="img" aria-label="Terminal session: the bot answers a question about returns with a source, and says it does not know about gift cards">
+<rect width="800" height="496" rx="10" fill="#0f1620"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f57"/>
+<circle cx="44" cy="22" r="6" fill="#febc2e"/>
+<circle cx="64" cy="22" r="6" fill="#28c840"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14">
+<text x="24" y="64" xml:space="preserve"><tspan fill="#79c0ff">You: </tspan><tspan fill="#e6edf3">Can I send back shoes after two weeks?</tspan></text>
+<text x="24" y="108" xml:space="preserve"><tspan fill="#8b98a5">Found:</tspan></text>
+<text x="24" y="130" xml:space="preserve"><tspan fill="#f2cc60">  [1] 0.85  </tspan><tspan fill="#8b98a5">returns.md: Returns: You can return any item within 30 days of delivery...</tspan></text>
+<text x="24" y="152" xml:space="preserve"><tspan fill="#f2cc60">  [2] 0.75  </tspan><tspan fill="#8b98a5">returns.md: Returns: Sale items can be exchanged for another size...</tspan></text>
+<text x="24" y="174" xml:space="preserve"><tspan fill="#f2cc60">  [3] 0.72  </tspan><tspan fill="#8b98a5">returns.md: Returns: Refunds go back to the card you paid with...</tspan></text>
+<text x="24" y="218" xml:space="preserve"><tspan fill="#7ee2b8">Bot: </tspan><tspan fill="#e6edf3">Yes, you can return shoes within 30 days of delivery, so sending them back</tspan></text>
+<text x="24" y="240" xml:space="preserve"><tspan fill="#e6edf3">     after two weeks is allowed. </tspan><tspan fill="#f2cc60">[1]</tspan></text>
+<text x="24" y="306" xml:space="preserve"><tspan fill="#79c0ff">You: </tspan><tspan fill="#e6edf3">Do you sell gift cards?</tspan></text>
+<text x="24" y="350" xml:space="preserve"><tspan fill="#8b98a5">Found:</tspan></text>
+<text x="24" y="372" xml:space="preserve"><tspan fill="#f2cc60">  [1] 0.67  </tspan><tspan fill="#8b98a5">returns.md: Returns: Sale items can be exchanged for another size...</tspan></text>
+<text x="24" y="394" xml:space="preserve"><tspan fill="#f2cc60">  [2] 0.61  </tspan><tspan fill="#8b98a5">store.md: Our store: You can collect an online order in the store...</tspan></text>
+<text x="24" y="416" xml:space="preserve"><tspan fill="#f2cc60">  [3] 0.58  </tspan><tspan fill="#8b98a5">returns.md: Returns: Refunds go back to the card you paid with...</tspan></text>
+<text x="24" y="460" xml:space="preserve"><tspan fill="#7ee2b8">Bot: </tspan><tspan fill="#e6edf3">I don&#x27;t know.</tspan></text>
+</g>
+</svg>
